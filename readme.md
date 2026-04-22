@@ -21,7 +21,6 @@ This project classifies SMS messages as spam or not spam using machine learning 
 
 ## Results
 - Naive Bayes Accuracy: ~95%  
-- Logistic Regression Accuracy: ~ (your value)
 
 ## Example
 Input: "Win a free ticket now!!!"  
