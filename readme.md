@@ -6,8 +6,7 @@ This project classifies SMS messages as spam or not spam using machine learning 
 ## Features
 - Data preprocessing and cleaning  
 - TF-IDF vectorization  
-- Model training using Naive Bayes  
-- Model comparison with Logistic Regression  
+- Model training using Naive Bayes    
 - Evaluation using accuracy, confusion matrix, and classification report  
 
 ## Tech Stack
